@@ -64,8 +64,8 @@ The final model achieved approximately:
 
 | Metric            | Accuracy |
 | ----------------- | -------: |
-| Training Accuracy |     ~89% |
-| Test Accuracy     |     ~89% |
+| Training Accuracy |     ~91% |
+| Test Accuracy     |     ~90% |
 
 The model was also tested on user-drawn digits through the interactive GUI.
 
