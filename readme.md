@@ -2,6 +2,9 @@
 
 A multiclass digit classification neural network built entirely from scratch using **NumPy**, with an interactive **Tkinter digit-drawing GUI** for real-time predictions.
 
+(You can try the digit identifier mini app yourself by running the last Tkinter code block in the digit ipynb file)
+(The equations file has my handwritten equations i wrote whilst the forward propagation and back propagation part of the network)
+
 ## What I Implemented
 
 ### Data Preprocessing
