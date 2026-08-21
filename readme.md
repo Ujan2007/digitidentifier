@@ -1,3 +1,13 @@
+
+
+## (Update) PyTorch Implementation
+
+I have also added a `digit_pytorch` file containing a PyTorch implementation of the same multiclass digit classification neural network using the same MNIST dataset.
+
+The architecture and overall training process are based on the neural network I previously built entirely from scratch using **NumPy**. This implementation uses **PyTorch** to handle tensor operations, automatic differentiation, backpropagation, and gradient-based optimization.
+
+This provides a comparison between implementing a neural network from scratch with NumPy and building the same network using a modern deep learning framework like PyTorch.
+
 # MNIST Neural Network From Scratch
 
 A multiclass digit classification neural network built entirely from scratch using **NumPy**, with an interactive **Tkinter digit-drawing GUI** for real-time predictions.
